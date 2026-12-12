@@ -1,0 +1,9 @@
+{
+  "type": "list",
+  "headline": "VYA PLAYER · prueba en Samsung",
+  "template": {"type": "separate", "layout": "0,0,12,1", "icon": "msx-white-soft:live-tv", "color": "msx-glass"},
+  "items": [
+    {"title": "VYA URBANA TV (nuestro canal)", "action": "video:https://pasarela.viaurbana.app/crm-videos/0/aula/canal/cefe5757191f2317ee7a057d1/vya.m3u8"},
+    {"title": "Vídeo de prueba (m3u8)", "action": "video:https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"}
+  ]
+}
